@@ -32,7 +32,7 @@ Example: ``start_fusion_server`` <br>
 Description: ``If this command is in your launch instructions, a fusion server will be started automatically when the player loads using the network layer you have previously selected.``
 
 ## join_fusion_server
-Usage: ``start_fusion_server`` <br>
-Example: ``start_fusion_server`` <br>
+Usage: ``join_fusion_server <steamid>`` <br>
+Example: ``join_fusion_server 18234764618342`` <br>
 
 Description: ``If this command is in your launch instructions, it will attempt to join the desired steamId's fusion server if they are actively hosting a lobby when the player loads.``
