@@ -8,6 +8,8 @@ Description: ``Sets the boot level from void.g114 to the specified level. If cal
 Usage: ``spawn_object <barcode> <x> <y> <z>`` <br>
 Example: ``spawn_object mypallet.spawnable.barcode 0 0 0`` <br>
 
+Secondary Usage: ``spawn_object <barcode> front_of_player``
+
 Description: ``Spawns an object from the assetwarehouse at the specified position when the player has been loaded into the level.``
 
 ## swap_avatar
